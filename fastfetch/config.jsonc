@@ -1,0 +1,40 @@
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+    "logo": {
+        "source": "~/.config/fastfetch/my_art.txt",
+        "color": {
+            "1": "magenta" // Фарбує твій ASCII-арт у бордовий
+        }
+    },
+    "display": {
+        "color": {
+            "keys": "magenta", // Бордові ключі
+            "title": "red"     // Червоний заголовок (ім'я користувача)
+        }
+    },
+    "modules": [
+        "title",
+        "separator",
+        "os",
+        "host",
+        "kernel",
+        "uptime",
+        "packages",
+        "shell",
+        "display",
+        "wm",
+        "theme",
+        "font",
+        "cursor",
+        "terminal",
+        "cpu",
+        "gpu",
+        "memory",
+        "swap",
+        "disk",
+        "localip",
+        "locale",
+        "break",
+        "colors"
+    ]
+}
