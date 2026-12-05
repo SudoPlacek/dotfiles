@@ -1,0 +1,30 @@
+font_family      Comic Mono
+font_size        11.0
+
+background       #141414
+foreground       #d0d0d0
+selection_bg     #2d2d2d
+selection_fg     #ffffff
+
+cursor           #e0e0e0
+cursor_text_color #141414
+
+window_padding_width 12
+background_opacity 1.0
+
+color0  #141414
+color8  #383838
+color1  #786e6e
+color9  #968a8a
+color2  #6e7870
+color10 #8a968c
+color3  #8a8a8a
+color11 #e0e0e0
+color4  #6a737d
+color12 #88939e
+color5  #756d78
+color13 #938996
+color6  #6d7878
+color14 #899696
+color7  #a0a0a0
+color15 #ffffff
