@@ -7,14 +7,12 @@
 }
 
 window#waybar {
-    /* Чистий темний графіт під фон оновленої Kitty (#141414) */
     background-color: #141414;
-    /* М'який туманно-сірий колір тексту */
     color: #d0d0d0;
     border-bottom: 1px solid #2d2d2d;
 }
 
-/* Модулі */
+
 #clock,
 #custom-date,
 #wireplumber,
@@ -25,7 +23,7 @@ window#waybar {
 }
 
 #clock {
-    color: #ffffff; /* Яскравий акцент (біле світло туманного маяка) */
+    color: #ffffff; 
     font-weight: bold;
 }
 
@@ -45,7 +43,7 @@ window#waybar {
     color: #a0a0a0;
 }
 
-/* Воркспейси Niri */
+
 #workspaces {
     background: transparent;
     margin: 0 4px;
@@ -60,7 +58,7 @@ window#waybar {
 
 #workspaces button.focused {
     color: #ffffff;
-    background-color: #2d2d2d; /* Колір selection_bg з оновленої Kitty */
+    background-color: #2d2d2d; 
     border-bottom: 2px solid #e0e0e0;
     font-weight: bold;
 }
